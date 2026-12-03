@@ -203,6 +203,8 @@
   // ---- Contadores animados (banda de datos) ----
   var counters = document.querySelectorAll('[data-count]');
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var heroVideo = document.getElementById('heroVideo');
+  if (heroVideo && reduceMotion) { heroVideo.removeAttribute('autoplay'); heroVideo.pause(); }
 
   function formatCount(value, decimals) {
     return value.toLocaleString(LOC, {

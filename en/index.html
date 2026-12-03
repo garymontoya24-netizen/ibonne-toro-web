@@ -58,7 +58,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-<link rel="preload" as="image" href="../images/hero-manizales.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="../images/hero-video-poster.jpg" fetchpriority="high">
 
 <link rel="stylesheet" href="../styles.css?v=18">
 
@@ -155,6 +155,7 @@
 }
 </script>
 <link rel="stylesheet" href="../gallery.css?v=2">
+<style>.hero-bg-video{transform:none!important;animation:none!important;background-size:cover;background-position:center}.hero-bg-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}</style>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -192,7 +193,7 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="inicio">
-  <div class="hero-bg" style="background-image:url('../images/hero-manizales.jpg')"></div>
+  <div class="hero-bg hero-bg-video" style="background-image:url('../images/hero-video-poster.jpg')"><video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="../images/hero-video-poster.jpg" aria-hidden="true" tabindex="-1"><source src="../images/hero-video.mp4" type="video/mp4"></video></div>
   <div class="hero-overlay"></div>
   <div class="container hero-content reveal">
     <p class="eyebrow eyebrow-gold">Real estate advisor · Manizales &amp; Colombia's Coffee Region</p>
@@ -1019,7 +1020,7 @@
 </a>
 
 <!-- Leaflet is lazy-loaded from script.js (with SRI) only when the map enters the viewport -->
-<script src="../script.js?v=11" defer></script>
+<script src="../script.js?v=12" defer></script>
 <script src="../gallery.js?v=2" defer></script>
 </body>
 </html>

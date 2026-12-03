@@ -59,7 +59,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
 <!-- Precarga del recurso LCP (imagen del hero) -->
-<link rel="preload" as="image" href="images/hero-manizales.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="images/hero-video-poster.jpg" fetchpriority="high">
 
 <link rel="stylesheet" href="styles.css?v=18">
 
@@ -159,6 +159,7 @@
 }
 </script>
 <link rel="stylesheet" href="gallery.css?v=2">
+<style>.hero-bg-video{transform:none!important;animation:none!important;background-size:cover;background-position:center}.hero-bg-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}</style>
 </head>
 <body>
 <a href="#main" class="skip-link">Saltar al contenido</a>
@@ -196,7 +197,7 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="inicio">
-  <div class="hero-bg" style="background-image:url('images/hero-manizales.jpg')"></div>
+  <div class="hero-bg hero-bg-video" style="background-image:url('images/hero-video-poster.jpg')"><video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="images/hero-video-poster.jpg" aria-hidden="true" tabindex="-1"><source src="images/hero-video.mp4" type="video/mp4"></video></div>
   <div class="hero-overlay"></div>
   <div class="container hero-content reveal">
     <p class="eyebrow eyebrow-gold">Asesora inmobiliaria · Manizales y Eje Cafetero</p>
@@ -878,7 +879,7 @@
 </a>
 
 <!-- Leaflet se carga de forma diferida desde script.js (con SRI) solo cuando el mapa entra en viewport -->
-<script src="script.js?v=11" defer></script>
+<script src="script.js?v=12" defer></script>
 <script src="gallery.js?v=2" defer></script>
 </body>
 </html>
