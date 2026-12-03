@@ -21,14 +21,14 @@
   var TXT = {
     es: {
       all: 'Todos', casa: 'Casas', apto: 'Apartamentos', reel: 'Reel', post: 'Publicación',
-      watch: 'Ver video', filter: 'Filtrar por tipo', close: 'Cerrar', prev: 'Video anterior', next: 'Video siguiente',
+      watch: 'Ver video', sheet: 'Ver ficha', filter: 'Filtrar por tipo', close: 'Cerrar', prev: 'Video anterior', next: 'Video siguiente',
       wa: 'Me interesa esta propiedad', openIg: 'Abrir en Instagram', moreIg: 'Ver más en @ibonne_toro',
       loading: 'Cargando video…', dialog: 'Video de la propiedad',
       waMsg: 'Hola Ibonne, vi esta propiedad en tu Instagram y quiero más información: '
     },
     en: {
       all: 'All', casa: 'Houses', apto: 'Apartments', reel: 'Reel', post: 'Post',
-      watch: 'Watch video', filter: 'Filter by type', close: 'Close', prev: 'Previous video', next: 'Next video',
+      watch: 'Watch video', sheet: 'Property sheet', filter: 'Filter by type', close: 'Close', prev: 'Previous video', next: 'Next video',
       wa: "I'm interested in this property", openIg: 'Open on Instagram', moreIg: 'See more on @ibonne_toro',
       loading: 'Loading video…', dialog: 'Property video',
       waMsg: "Hi Ibonne, I saw this property on your Instagram and I'd like more information: "
@@ -38,28 +38,28 @@
 
   // img = portada local (images/). Se puede reemplazar por una captura real del video.
   var ITEMS = [
-    { k: 'casa', t: 'reel', id: 'DeInF2IOpeW', img: 'gal-1.jpg',              place: 'La Florida, Villamaría',
+    { k: 'casa', t: 'reel', id: 'DeInF2IOpeW', img: 'fichas/portadas/casa-campestre-la-florida.jpg', ficha: 'casa-campestre-la-florida',              place: 'La Florida, Villamaría',
       es: { title: 'Casa campestre', meta: '$2.400 millones' },
       en: { title: 'Country house', meta: 'COP 2,400M · ≈ US$727K' } },
-    { k: 'casa', t: 'reel', id: 'DdvJpClBJYe', img: 'sector-bella-suiza.jpg', place: 'Tejares',
+    { k: 'casa', t: 'reel', id: 'DdvJpClBJYe', img: 'fichas/portadas/casa-tejares.jpg', ficha: 'casa-tejares', place: 'Tejares',
       es: { title: 'Casa de dos plantas', meta: '$2.200 millones' },
       en: { title: 'Two-story house', meta: 'COP 2,200M · ≈ US$666K' } },
-    { k: 'casa', t: 'reel', id: 'DeCoUKNuUAw', img: 'sector-toscana.jpg',     place: 'El Trébol',
+    { k: 'casa', t: 'reel', id: 'DeCoUKNuUAw', img: 'fichas/portadas/casa-campestre-el-trebol-494.jpg', ficha: 'casa-campestre-el-trebol-494',     place: 'El Trébol',
       es: { title: 'Casa campestre', meta: 'Lote independiente · estrato 6' },
       en: { title: 'Country house', meta: 'Private lot · stratum 6' } },
-    { k: 'casa', t: 'reel', id: 'DcUDxYrB5ha', img: 'sector-palermo.jpg',     place: 'Palermo',
+    { k: 'casa', t: 'reel', id: 'DcUDxYrB5ha', img: 'fichas/portadas/casa-palermo.jpg', ficha: 'casa-palermo',     place: 'Palermo',
       es: { title: 'Casa en conjunto cerrado', meta: '$1.150 millones' },
       en: { title: 'House in a gated community', meta: 'COP 1,150M · ≈ US$348K' } },
-    { k: 'casa', t: 'p',    id: 'De689jtlrWN', img: 'sector-la-florida.jpg',  place: 'La Florida',
+    { k: 'casa', t: 'p',    id: 'De689jtlrWN', img: 'fichas/portadas/casa-moderna-la-florida.jpg', ficha: 'casa-moderna-la-florida',  place: 'La Florida',
       es: { title: 'Casa moderna', meta: '$2.100 millones' },
       en: { title: 'Modern house', meta: 'COP 2,100M · ≈ US$636K' } },
-    { k: 'casa', t: 'reel', id: 'DbLsCTkO4RA', img: 'sector-la-rambla.jpg',   place: 'El Trébol',
+    { k: 'casa', t: 'reel', id: 'DbLsCTkO4RA', img: 'fichas/portadas/casa-campestre-el-trebol-453.jpg', ficha: 'casa-campestre-el-trebol-453',   place: 'El Trébol',
       es: { title: 'Casa campestre', meta: '453 m² de terreno' },
       en: { title: 'Country house', meta: '453 m² of land' } },
-    { k: 'apto', t: 'reel', id: 'De67wxOBMuC', img: 'sector-el-cable.jpg',    place: 'Cerro de Oro',
+    { k: 'apto', t: 'reel', id: 'De67wxOBMuC', img: 'fichas/portadas/apartamento-cerro-de-oro.jpg', ficha: 'apartamento-cerro-de-oro',    place: 'Cerro de Oro',
       es: { title: 'Apartamento', meta: 'Estrato 6' },
       en: { title: 'Apartment', meta: 'Stratum 6' } },
-    { k: 'apto', t: 'reel', id: 'Dc_Vzbys_wV', img: 'sector-expoferias.jpg',  place: 'Expoferias',
+    { k: 'apto', t: 'reel', id: 'Dc_Vzbys_wV', img: 'fichas/portadas/apartamento-expoferias.jpg', ficha: 'apartamento-expoferias',  place: 'Expoferias',
       es: { title: 'Apartamento', meta: '98 m² · vista a la reserva' },
       en: { title: 'Apartment', meta: '98 m² · reserve views' } }
   ];
@@ -126,7 +126,7 @@
 
   // ---------- visor (modal) ----------
   var view = indicesFor('all');
-  var modal, frame, mPlace, mTitle, mCount, mWa, mIg, pos = 0, lastFocus = null;
+  var modal, frame, mPlace, mTitle, mCount, mWa, mIg, mFicha, pos = 0, lastFocus = null;
 
   function buildModal() {
     modal = document.createElement('div');
@@ -145,6 +145,7 @@
         '<div class="gx-m-foot">' +
           '<button type="button" class="gx-m-nav gx-m-prev" aria-label="' + esc(T.prev) + '">' + ICON_L + '</button>' +
           '<a class="btn btn-gold gx-m-wa" target="_blank" rel="noopener">' + ICON_WA + '<span>' + esc(T.wa) + '</span></a>' +
+          '<a class="btn btn-ghost gx-m-ficha">' + esc(T.sheet) + '</a>' +
           '<a class="gx-m-ig" target="_blank" rel="noopener" aria-label="' + esc(T.openIg) + '" title="' + esc(T.openIg) + '">' + ICON_IG + '</a>' +
           '<button type="button" class="gx-m-nav gx-m-next" aria-label="' + esc(T.next) + '">' + ICON_R + '</button>' +
         '</div>' +
@@ -156,6 +157,7 @@
     mCount = modal.querySelector('.gx-m-count');
     mWa = modal.querySelector('.gx-m-wa');
     mIg = modal.querySelector('.gx-m-ig');
+    mFicha = modal.querySelector('.gx-m-ficha');
     modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
     modal.querySelector('.gx-m-close').addEventListener('click', closeModal);
     modal.querySelector('.gx-m-prev').addEventListener('click', function () { show(pos - 1); });
@@ -171,6 +173,8 @@
     mCount.textContent = (pos + 1) + ' / ' + view.length;
     mWa.href = waLink(it);
     mIg.href = it.url;
+    mFicha.hidden = !it.ficha;
+    if (it.ficha) mFicha.href = '/fichas/' + it.ficha + '/';
     frame.innerHTML = iframeHTML(it);
   }
   function openModal(globalIdx, trigger) {

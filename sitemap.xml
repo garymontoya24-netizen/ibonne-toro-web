@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ibonnetoroinversionesinmobiliarias.com/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/"/>
@@ -20,6 +20,8 @@
   </url>
   <url>
     <loc>https://ibonnetoroinversionesinmobiliarias.com/inversion/articulo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/inversion/articulo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/investing-in-manizales/"/>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -32,6 +34,12 @@
   </url>
   <url>
     <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-la-florida/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-la-florida.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-la-florida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-la-florida/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-la-florida.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-la-florida.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-la-florida.jpg</image:loc></image:image>
     <lastmod>2026-11-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -41,5 +49,283 @@
     <lastmod>2026-11-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-san-marcel/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-san-marcel.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-san-marcel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-san-marcel/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-san-marcel.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-san-marcel.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-san-marcel.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-la-florida-146/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/casa-la-florida-146/01.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-la-florida-146/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-la-florida-146/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/casa-la-florida-146/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/casa-la-florida-146/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/casa-la-florida-146/01.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-milan/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-milan/01.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-milan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-milan/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-milan/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-milan/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-milan/01.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-la-florida-94/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/casa-la-florida-94/01.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-la-florida-94/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-la-florida-94/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/casa-la-florida-94/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/casa-la-florida-94/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/casa-la-florida-94/01.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-baja-suiza-57/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-baja-suiza-57/01.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-baja-suiza-57/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-baja-suiza-57/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-baja-suiza-57/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-baja-suiza-57/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-baja-suiza-57/01.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-baja-suiza-62/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-baja-suiza-62/01.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-baja-suiza-62/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-baja-suiza-62/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-baja-suiza-62/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-baja-suiza-62/01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-baja-suiza-62/01.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-campestre-la-florida/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-la-florida.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-campestre-la-florida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-campestre-la-florida/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-la-florida.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-la-florida.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-la-florida.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-tejares/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-tejares.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-tejares/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-tejares/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-tejares.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-tejares.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-tejares.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-campestre-el-trebol-494/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-el-trebol-494.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-campestre-el-trebol-494/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-campestre-el-trebol-494/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-el-trebol-494.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-el-trebol-494.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-el-trebol-494.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-palermo/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-palermo.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-palermo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-palermo/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-palermo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-palermo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-palermo.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-moderna-la-florida/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-moderna-la-florida.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-moderna-la-florida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-moderna-la-florida/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-moderna-la-florida.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-moderna-la-florida.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-moderna-la-florida.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-campestre-el-trebol-453/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-el-trebol-453.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-campestre-el-trebol-453/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-campestre-el-trebol-453/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-el-trebol-453.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-el-trebol-453.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-campestre-el-trebol-453.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-cerro-de-oro/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/apartamento-cerro-de-oro.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-cerro-de-oro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-cerro-de-oro/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/apartamento-cerro-de-oro.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/apartamento-cerro-de-oro.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/apartamento-cerro-de-oro.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-expoferias/</loc>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/apartamento-expoferias.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-expoferias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-expoferias/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/apartamento-expoferias.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/apartamento-expoferias.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/apartamento-expoferias.jpg</image:loc></image:image>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-san-marcel/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-san-marcel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-san-marcel/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-la-florida-146/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-la-florida-146/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-la-florida-146/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-milan/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-milan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-milan/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-la-florida-94/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-la-florida-94/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-la-florida-94/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-baja-suiza-57/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-baja-suiza-57/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-baja-suiza-57/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-baja-suiza-62/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-baja-suiza-62/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-baja-suiza-62/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-campestre-la-florida/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-campestre-la-florida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-campestre-la-florida/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-tejares/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-tejares/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-tejares/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-campestre-el-trebol-494/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-campestre-el-trebol-494/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-campestre-el-trebol-494/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-palermo/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-palermo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-palermo/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-moderna-la-florida/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-moderna-la-florida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-moderna-la-florida/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-campestre-el-trebol-453/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-campestre-el-trebol-453/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-campestre-el-trebol-453/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-cerro-de-oro/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-cerro-de-oro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-cerro-de-oro/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-expoferias/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/apartamento-expoferias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-expoferias/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-la-florida/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-la-florida/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-la-florida/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/investing-in-manizales/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/inversion/articulo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/investing-in-manizales/"/>
+    <lastmod>2026-12-03</lastmod>
   </url>
 </urlset>

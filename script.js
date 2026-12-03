@@ -490,6 +490,7 @@
       persistLead(data);
       track('lead_formulario', { interes: data.interest || 'no_indicado', idioma: LANG });
       if (window.gtag) window.gtag('event', 'generate_lead', { interes: data.interest || 'no_indicado', idioma: LANG });
+      if (window.fbq) window.fbq('track', 'Lead', { idioma: LANG });
 
       var text = encodeURIComponent(buildMessage(data));
       var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + text;

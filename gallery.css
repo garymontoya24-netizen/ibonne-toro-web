@@ -165,3 +165,7 @@
   .gx-in .gx-tile{animation:none}
   .gx-card,.gx-img{transition:none}
 }
+
+.gx-m-ficha{white-space:nowrap;padding:.6rem 1rem;font-size:.85rem}
+.gx-m-ficha[hidden]{display:none}
+.gx-m-foot{flex-wrap:wrap;justify-content:center}
