@@ -18,6 +18,47 @@
   // Si en el futuro hay correo propio, defínelo aquí para activar el envío por email.
   var CONTACT_EMAIL = ''; // p. ej. 'contacto@ibonnetoro.com'
 
+  // ---- IDIOMA ----
+  // El mismo script sirve a la página en español (/) y a la versión en inglés (/en/).
+  // El idioma se toma del atributo lang de <html>.
+  var LANG = (document.documentElement.lang || 'es').slice(0, 2) === 'en' ? 'en' : 'es';
+  var LOC = LANG === 'en' ? 'en-US' : 'es-CO';
+  var I18N = {
+    es: {
+      menuOpen: 'Abrir menú', menuClose: 'Cerrar menú', cur: '$',
+      yearOne: ' año', yearMany: ' años', perYear: '% / año',
+      simMsg: function (monto, rate, valor, yrs) {
+        return 'Hola Ibonne, usé el simulador: si invierto ' + monto + ' con una valorización del ' + rate +
+          '% podría llegar a ' + valor + ' en ' + yrs + '. Me gustaría ver opciones reales.';
+      },
+      hello: 'Hola Ibonne, quiero solicitar una asesoría.',
+      lName: 'Nombre: ', lContact: 'Contacto: ', lInterest: 'Interés: ', lMsg: 'Mensaje: ',
+      lCountry: 'Ubicación: ', lBudget: 'Presupuesto: ',
+      errName: 'Por favor escribe tu nombre.',
+      errContact: 'Déjame un WhatsApp o correo para poder responderte.',
+      errConsent: 'Necesito tu autorización para tratar tus datos y poder contactarte.',
+      opening: 'Abriendo WhatsApp con tu mensaje… Si no se abre, escríbenos al +57 310 497 33 36.',
+      mapTitle: 'Mapa de Manizales'
+    },
+    en: {
+      menuOpen: 'Open menu', menuClose: 'Close menu', cur: 'US$',
+      yearOne: ' year', yearMany: ' years', perYear: '% / year',
+      simMsg: function (monto, rate, valor, yrs) {
+        return 'Hi Ibonne, I used the simulator: if I invest ' + monto + ' with ' + rate +
+          '% annual appreciation it could reach ' + valor + ' in ' + yrs + '. I would like to see real options.';
+      },
+      hello: 'Hi Ibonne, I would like to request an advisory call.',
+      lName: 'Name: ', lContact: 'Contact: ', lInterest: 'Interest: ', lMsg: 'Message: ',
+      lCountry: 'Based in: ', lBudget: 'Budget: ',
+      errName: 'Please enter your name.',
+      errContact: 'Leave me a WhatsApp number or email so I can reply.',
+      errConsent: 'I need your consent to process your data and contact you.',
+      opening: 'Opening WhatsApp with your message… If it does not open, message +57 310 497 33 36.',
+      mapTitle: 'Map of Manizales'
+    }
+  };
+  var T = I18N[LANG];
+
   var header   = document.getElementById('header');
   var nav      = document.getElementById('nav');
   var toggle   = document.getElementById('navToggle');
@@ -85,7 +126,7 @@
     nav.classList.add('open');
     toggle.classList.add('open');
     toggle.setAttribute('aria-expanded', 'true');
-    toggle.setAttribute('aria-label', 'Cerrar menú');
+    toggle.setAttribute('aria-label', T.menuClose);
     setBackgroundInert(true);
     var first = nav.querySelector('a');
     if (first) first.focus();
@@ -96,7 +137,7 @@
     nav.classList.remove('open');
     toggle.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-label', 'Abrir menú');
+    toggle.setAttribute('aria-label', T.menuOpen);
     setBackgroundInert(false);
     if (wasOpen) toggle.focus();
   }
@@ -164,7 +205,7 @@
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function formatCount(value, decimals) {
-    return value.toLocaleString('es-CO', {
+    return value.toLocaleString(LOC, {
       minimumFractionDigits: decimals,
       maximumFractionDigits: decimals
     });
@@ -175,7 +216,12 @@
     var prefix = el.getAttribute('data-prefix') || '';
     var suffix = el.getAttribute('data-suffix') || '';
     if (isNaN(target)) return;
-    if (reduceMotion) { el.textContent = prefix + formatCount(target, decimals) + suffix; return; }
+    var finalText = prefix + formatCount(target, decimals) + suffix;
+    if (reduceMotion) { el.textContent = finalText; return; }
+    // Fija el ancho final antes de animar para que la diagramación no salte
+    el.textContent = finalText;
+    el.style.minWidth = el.getBoundingClientRect().width + 'px';
+    el.style.textAlign = 'left';
     var duration = 1400, start = null;
     function step(ts) {
       if (start === null) start = ts;
@@ -292,7 +338,7 @@
   }
   function mapFallback(el) {
     _mapInit = true;
-    el.innerHTML = '<iframe title="Mapa de Manizales" style="width:100%;height:100%;border:0" ' +
+    el.innerHTML = '<iframe title="' + T.mapTitle + '" style="width:100%;height:100%;border:0" ' +
       'loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-75.5300,5.0200,-75.4400,5.0900&layer=mapnik"></iframe>';
   }
 
@@ -334,7 +380,8 @@
   var simYears = document.getElementById('simYears');
   var simRate  = document.getElementById('simRate');
 
-  function money(n) { return '$' + Math.round(n).toLocaleString('es-CO'); }
+  function money(n) { return T.cur + Math.round(n).toLocaleString(LOC); }
+  function yrsLabel(y) { return y + (y === 1 ? T.yearOne : T.yearMany); }
   function setRangeFill(el) {
     if (!el) return;
     var min = parseFloat(el.min), max = parseFloat(el.max), val = parseFloat(el.value);
@@ -354,12 +401,12 @@
     var valorEl  = document.getElementById('simValor');
     var gainEl   = document.getElementById('simGain');
 
-    var yearsLabel = years + (years === 1 ? ' año' : ' años');
+    var yearsLabel = yrsLabel(years);
     if (montoOut) montoOut.textContent = money(monto);
     if (yearsOut) yearsOut.textContent = yearsLabel;
     var yearsBadge = document.getElementById('simYearsBadge');
     if (yearsBadge) yearsBadge.textContent = yearsLabel;
-    if (rateOut)  rateOut.textContent  = rate.toLocaleString('es-CO') + '% / año';
+    if (rateOut)  rateOut.textContent  = rate.toLocaleString(LOC) + T.perYear;
     if (valorEl)  valorEl.textContent  = money(valor);
     if (gainEl)   gainEl.textContent   = '+' + money(valor - monto);
 
@@ -367,9 +414,7 @@
 
     var simCta = document.getElementById('simCta');
     if (simCta) {
-      var msg = 'Hola Ibonne, usé el simulador: si invierto ' + money(monto)
-        + ' con una valorización del ' + rate.toLocaleString('es-CO') + '% podría llegar a ' + money(valor)
-        + ' en ' + years + (years === 1 ? ' año' : ' años') + '. Me gustaría ver opciones reales.';
+      var msg = T.simMsg(money(monto), rate.toLocaleString(LOC), money(valor), yrsLabel(years));
       simCta.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg);
     }
   }
@@ -386,12 +431,14 @@
 
   function buildMessage(data) {
     var lines = [
-      'Hola Ibonne, quiero solicitar una asesoría.',
+      T.hello,
       '',
-      'Nombre: ' + data.name,
-      data.contact ? 'Contacto: ' + data.contact : null,
-      data.interest ? 'Interés: ' + data.interest : null,
-      data.message ? 'Mensaje: ' + data.message : null
+      T.lName + data.name,
+      data.contact ? T.lContact + data.contact : null,
+      data.country ? T.lCountry + data.country : null,
+      data.interest ? T.lInterest + data.interest : null,
+      data.budget ? T.lBudget + data.budget : null,
+      data.message ? T.lMsg + data.message : null
     ].filter(Boolean);
     return lines.join('\n');
   }
@@ -403,7 +450,7 @@
     try {
       var key = 'it_leads';
       var arr = JSON.parse(localStorage.getItem(key) || '[]');
-      arr.push({ ts: new Date().toISOString(), name: data.name, contact: data.contact, interest: data.interest, message: data.message });
+      arr.push({ ts: new Date().toISOString(), lang: LANG, name: data.name, contact: data.contact, country: data.country, interest: data.interest, budget: data.budget, message: data.message });
       localStorage.setItem(key, JSON.stringify(arr.slice(-50)));
     } catch (e) {}
   }
@@ -421,28 +468,31 @@
         name: form.name.value.trim(),
         contact: form.contact.value.trim(),
         interest: form.interest.value,
+        country: form.country ? form.country.value.trim() : '',
+        budget: form.budget ? form.budget.value : '',
         message: form.message.value.trim()
       };
 
       form.name.removeAttribute('aria-invalid');
       form.contact.removeAttribute('aria-invalid');
 
-      if (!data.name) return fieldError(form.name, 'Por favor escribe tu nombre.');
-      if (!data.contact) return fieldError(form.contact, 'Déjame un WhatsApp o correo para poder responderte.');
+      if (!data.name) return fieldError(form.name, T.errName);
+      if (!data.contact) return fieldError(form.contact, T.errContact);
       if (form.consent && !form.consent.checked) {
-        note.textContent = 'Necesito tu autorización para tratar tus datos y poder contactarte.';
+        note.textContent = T.errConsent;
         note.className = 'form-note err';
         form.consent.focus();
         return;
       }
 
       persistLead(data);
-      track('lead_formulario', { interes: data.interest || 'no_indicado' });
+      track('lead_formulario', { interes: data.interest || 'no_indicado', idioma: LANG });
+      if (window.gtag) window.gtag('event', 'generate_lead', { interes: data.interest || 'no_indicado', idioma: LANG });
 
       var text = encodeURIComponent(buildMessage(data));
       var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + text;
 
-      note.textContent = 'Abriendo WhatsApp con tu mensaje… Si no se abre, escríbenos al +57 310 497 33 36.';
+      note.textContent = T.opening;
       note.className = 'form-note ok';
 
       var win = window.open(url, '_blank');
