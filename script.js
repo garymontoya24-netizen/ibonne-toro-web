@@ -492,7 +492,9 @@
       if (window.gtag) window.gtag('event', 'generate_lead', { interes: data.interest || 'no_indicado', idioma: LANG });
       if (window.fbq) window.fbq('track', 'Lead', { idioma: LANG });
 
-      var text = encodeURIComponent(buildMessage(data));
+      var msgForm = buildMessage(data);
+      if (window.ibonneConOrigen) msgForm = window.ibonneConOrigen(msgForm);
+      var text = encodeURIComponent(msgForm);
       var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + text;
 
       note.textContent = T.opening;
