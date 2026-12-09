@@ -20,6 +20,7 @@
   function propiedad(extra) {
     if (d.propiedad) {
       extra.content_ids = [d.propiedad];
+      extra.content_type = 'home_listing';
       extra.content_name = d.nombre;
     }
     return extra;
