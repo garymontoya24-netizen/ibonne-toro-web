@@ -1,6 +1,7 @@
 // Píxel de Meta de IBONNE TORO ("Sitio web Ibonne Toro"). Archivo externo por la Content-Security-Policy.
 (function () {
-  var ID = '1130575203074375';
+  // Dos píxeles: el del portafolio y el de la cuenta publicitaria de Ibonne (252265429). Cada evento llega a ambos.
+  var IDS = ['1130575203074375', '2109684176410475'];
   // Fuera del dominio real no se carga nada de Meta: los eventos quedan en fbq.queue para poder probarlos.
   var real = /(^|\.)ibonnetoroinversionesinmobiliarias\.com$/.test(location.hostname);
   if (window.fbq) return;
@@ -11,8 +12,10 @@
     s.async = true; s.src = 'https://connect.facebook.net/en_US/fbevents.js';
     document.head.appendChild(s);
   }
-  fbq('set', 'autoConfig', false, ID); // solo se envían los eventos definidos aquí
-  fbq('init', ID);
+  IDS.forEach(function (id) {
+    fbq('set', 'autoConfig', false, id); // solo se envían los eventos definidos aquí
+    fbq('init', id);
+  });
   fbq('track', 'PageView');
 
   // Ficha de propiedad: <html data-propiedad="..." data-nombre="..." data-precio="...">
