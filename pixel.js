@@ -35,4 +35,8 @@
     if (!isWa && href.indexOf('tel:') !== 0) return;
     fbq('track', 'Contact', propiedad({ canal: isWa ? 'whatsapp' : 'telefono' }));
   }, true);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href]') : null;
+    if (a && /\.pdf($|\?)/i.test(a.getAttribute('href') || '')) fbq('trackCustom', 'DescargaPortafolio', { archivo: a.getAttribute('href') });
+  }, true);
 })();
