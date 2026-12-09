@@ -169,3 +169,8 @@
 .gx-m-ficha{white-space:nowrap;padding:.6rem 1rem;font-size:.85rem}
 .gx-m-ficha[hidden]{display:none}
 .gx-m-foot{flex-wrap:wrap;justify-content:center}
+
+/* Visor de fotos (propiedades sin video) */
+.gx-gal{position:absolute;inset:0;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;height:100%;background:var(--azul,#2C3E50)}
+.gx-gal img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;scroll-snap-align:center}
+.gx-m-ig[hidden]{display:none}

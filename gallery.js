@@ -20,14 +20,14 @@
 
   var TXT = {
     es: {
-      all: 'Todos', casa: 'Casas', apto: 'Apartamentos', reel: 'Reel', post: 'Publicación',
+      all: 'Todos', casa: 'Casas', apto: 'Apartamentos', reel: 'Reel', post: 'Publicación', photos: 'Fotos',
       watch: 'Ver video', sheet: 'Ver ficha', filter: 'Filtrar por tipo', close: 'Cerrar', prev: 'Video anterior', next: 'Video siguiente',
       wa: 'Me interesa esta propiedad', openIg: 'Abrir en Instagram', moreIg: 'Ver más en @ibonne_toro',
       loading: 'Cargando video…', dialog: 'Video de la propiedad',
       waMsg: 'Hola Ibonne, vi esta propiedad en tu Instagram y quiero más información: '
     },
     en: {
-      all: 'All', casa: 'Houses', apto: 'Apartments', reel: 'Reel', post: 'Post',
+      all: 'All', casa: 'Houses', apto: 'Apartments', reel: 'Reel', post: 'Post', photos: 'Photos',
       watch: 'Watch video', sheet: 'Property sheet', filter: 'Filter by type', close: 'Close', prev: 'Previous video', next: 'Next video',
       wa: "I'm interested in this property", openIg: 'Open on Instagram', moreIg: 'See more on @ibonne_toro',
       loading: 'Loading video…', dialog: 'Property video',
@@ -41,6 +41,9 @@
     { k: 'casa', t: 'reel', id: 'DeInF2IOpeW', img: 'fichas/portadas/casa-campestre-la-florida.jpg', ficha: 'casa-campestre-la-florida',              place: 'La Florida, Villamaría',
       es: { title: 'Casa campestre', meta: '$2.400 millones' },
       en: { title: 'Country house', meta: 'COP 2,400M · ≈ US$727K' } },
+    { k: 'casa', t: 'fotos', id: 'casa-san-marcel-108', n: 7, img: 'fichas/portadas/casa-san-marcel-108.jpg', ficha: 'casa-san-marcel-108', place: 'San Marcel',
+      es: { title: 'Casa en conjunto con piscina', meta: '$750 millones · estrato 6' },
+      en: { title: 'House in a community with pool', meta: 'COP 750M · stratum 6' } },
     { k: 'casa', t: 'reel', id: 'DdvJpClBJYe', img: 'fichas/portadas/casa-tejares.jpg', ficha: 'casa-tejares', place: 'Tejares',
       es: { title: 'Casa de dos plantas', meta: '$2.200 millones' },
       en: { title: 'Two-story house', meta: 'COP 2,200M · ≈ US$666K' } },
@@ -64,13 +67,16 @@
       en: { title: 'Apartment', meta: '98 m² · reserve views' } }
   ];
   ITEMS.forEach(function (it) {
-    it.url = 'https://www.instagram.com/' + (it.t === 'p' ? 'p' : 'reel') + '/' + it.id + '/';
+    it.url = it.t === 'fotos' ? 'https://ibonnetoroinversionesinmobiliarias.com/fichas/' + it.id + '/' :
+      'https://www.instagram.com/' + (it.t === 'p' ? 'p' : 'reel') + '/' + it.id + '/';
   });
 
   // Reparto del mosaico (columnas × filas) para que siempre cuadre sin huecos
   var PATTERNS = {
     8: [[2, 2], [1, 2], [1, 1], [1, 1], [1, 2], [2, 1], [2, 1], [1, 2]],
     6: [[2, 2], [1, 2], [1, 1], [1, 1], [2, 1], [2, 1]],
+    7: [[2, 2], [1, 2], [1, 1], [1, 1], [2, 1], [1, 1], [1, 1]],
+    9: [[2, 2], [1, 2], [1, 1], [1, 1], [1, 2], [2, 1], [1, 1], [2, 1], [1, 1]],
     2: [[2, 2], [2, 2]]
   };
 
@@ -102,7 +108,7 @@
       ' aria-label="' + esc(T.watch + ': ' + d.title + ' · ' + it.place + ' · ' + d.meta) + '">' +
       '<img class="gx-img" src="' + BASE + 'images/' + it.img + '" alt="" width="600" height="800" loading="lazy" decoding="async">' +
       '<span class="gx-shade"></span>' +
-      '<span class="gx-badge">' + (it.t === 'p' ? T.post : T.reel) + '</span>' +
+      '<span class="gx-badge">' + (it.t === 'fotos' ? T.photos : it.t === 'p' ? T.post : T.reel) + '</span>' +
       '<span class="gx-play" aria-hidden="true">' + ICON_PLAY + '</span>' +
       '<span class="gx-cap"><span class="gx-place">' + esc(it.place) + '</span>' +
       '<span class="gx-title">' + esc(d.title) + '</span>' +
@@ -119,7 +125,15 @@
     return '<div class="gx-cta"><a class="btn btn-ghost" href="' + IG_PROFILE +
       '" target="_blank" rel="noopener">' + ICON_IG + T.moreIg + '</a></div>';
   }
+  function fotosHTML(it) {
+    var h = '<div class="gx-gal" tabindex="0">';
+    for (var i = 1; i <= it.n; i++) {
+      h += '<img src="' + BASE + 'images/fichas/' + it.id + '/' + (i < 10 ? '0' : '') + i + '.jpg" alt="' + esc(it[LANG].title + ' · ' + it.place + ' · ' + i + '/' + it.n) + '" loading="lazy">';
+    }
+    return h + '</div>';
+  }
   function iframeHTML(it) {
+    if (it.t === 'fotos') return fotosHTML(it);
     return '<iframe src="' + it.url + 'embed" title="' + esc(it[LANG].title + ' · ' + it.place) + '"' +
       ' allow="encrypted-media; fullscreen; clipboard-write" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
   }
@@ -173,6 +187,7 @@
     mCount.textContent = (pos + 1) + ' / ' + view.length;
     mWa.href = waLink(it);
     mIg.href = it.url;
+    mIg.hidden = it.t === 'fotos';
     mFicha.hidden = !it.ficha;
     if (it.ficha) mFicha.href = '/fichas/' + it.ficha + '/';
     frame.innerHTML = iframeHTML(it);

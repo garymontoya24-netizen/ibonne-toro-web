@@ -283,4 +283,19 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/investing-in-manizales/"/>
     <lastmod>2026-12-03</lastmod>
   </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-san-marcel-108/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-san-marcel-108/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-san-marcel-108/"/>
+    <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/portadas/casa-san-marcel-108.jpg</image:loc></image:image>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-san-marcel-108/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/fichas/casa-san-marcel-108/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/casa-san-marcel-108/"/>
+    <lastmod>2026-12-03</lastmod>
+  </url>
 </urlset>
