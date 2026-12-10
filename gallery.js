@@ -67,7 +67,7 @@
       en: { title: 'Apartment', meta: '98 m² · reserve views' } }
   ];
   ITEMS.forEach(function (it) {
-    it.url = it.t === 'fotos' ? 'https://ibonnetoroinversionesinmobiliarias.com/fichas/' + it.id + '/' :
+    it.url = it.t === 'fotos' ? 'https://ibonnetoroinversionesinmobiliarias.com/activos/' + it.id + '/' :
       'https://www.instagram.com/' + (it.t === 'p' ? 'p' : 'reel') + '/' + it.id + '/';
   });
 
@@ -189,7 +189,7 @@
     mIg.href = it.url;
     mIg.hidden = it.t === 'fotos';
     mFicha.hidden = !it.ficha;
-    if (it.ficha) mFicha.href = '/fichas/' + it.ficha + '/';
+    if (it.ficha) mFicha.href = '/activos/' + it.ficha + '/';
     frame.innerHTML = iframeHTML(it);
   }
   function openModal(globalIdx, trigger) {
