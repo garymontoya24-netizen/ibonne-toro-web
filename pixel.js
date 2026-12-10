@@ -20,15 +20,50 @@
 
   // Ficha de propiedad: <html data-propiedad="..." data-nombre="..." data-precio="...">
   var d = document.documentElement.dataset;
+  var path = location.pathname;
+  // Categoría para segmentar públicos más adelante (un solo evento, distintos filtros).
+  var categoria = d.propiedad
+    ? (/campestre/.test(d.propiedad) ? 'campestre' : /^apartamento/.test(d.propiedad) ? 'apartamento' : 'casa')
+    : /^\/(en\/)?(inversion|investing)/.test(path) ? 'inversion'
+    : /^\/wa\//.test(path) ? (new URLSearchParams(location.search).get('c') || 'general') : 'general';
+  // Llegada desde un DM de Instagram/Facebook (enlaces con utm_medium=dm).
+  var qs = new URLSearchParams(location.search);
+  var desdeDM = /^dm$/i.test(qs.get('utm_medium') || '');
+  var tema = qs.get('utm_campaign') || qs.get('t') || '';
+  try {
+    if (desdeDM) sessionStorage.setItem('ib_dm', tema || '1');
+    else if (sessionStorage.getItem('ib_dm')) { desdeDM = true; tema = tema || sessionStorage.getItem('ib_dm'); }
+  } catch (e) {}
+  var origen = desdeDM ? 'dm' : (window.ibonneOrigen && window.ibonneOrigen()) || 'web';
   function propiedad(extra) {
     if (d.propiedad) {
       extra.content_ids = [d.propiedad];
       extra.content_type = 'home_listing';
       extra.content_name = d.nombre;
     }
+    extra.categoria = categoria;
+    extra.origen = origen;
     return extra;
   }
-  if (d.propiedad) fbq('track', 'ViewContent', propiedad({ value: Number(d.precio), currency: 'COP' }));
+  // InteresInmueble: UN solo evento que junta todas las señales de interés (ver una propiedad,
+  // abrir fotos, ver el video, llegar desde un DM, tocar WhatsApp, páginas de inversión).
+  // Un público con este evento se llena mucho más rápido que uno por cada acción.
+  var interesEnviado = {};
+  function interes(senal) {
+    if (interesEnviado[senal]) return;
+    interesEnviado[senal] = 1;
+    fbq('trackCustom', 'InteresInmueble', propiedad({ senal: senal, tema: tema || undefined }));
+    if (window.gtag) window.gtag('event', 'interes_inmueble', { senal: senal, categoria: categoria, origen: origen, propiedad: d.propiedad || '' });
+  }
+  window.ibonneInteres = interes;
+  if (d.propiedad) {
+    fbq('track', 'ViewContent', propiedad({ value: Number(d.precio), currency: 'COP' }));
+    interes('ficha');
+  } else if (categoria === 'inversion') interes('inversion');
+  if (desdeDM && !/^\/wa\//.test(path)) {
+    fbq('trackCustom', 'LlegaDesdeDM', propiedad({ tema: tema || 'general' }));
+    interes('dm');
+  }
 
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest('a[href]') : null;
@@ -37,6 +72,16 @@
     var isWa = href.indexOf('wa.me') !== -1;
     if (!isWa && href.indexOf('tel:') !== 0) return;
     fbq('track', 'Contact', propiedad({ canal: isWa ? 'whatsapp' : 'telefono' }));
+    interes('contacto');
+  }, true);
+  // Fotos y video de las fichas (ficha.js envía VerFotos; aquí se suman al evento de interés).
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest) return;
+    if (e.target.closest('.gal2 [data-i], .galeria [data-i]')) interes('fotos');
+    if (e.target.closest('.video button')) {
+      if (!interesEnviado.video) fbq('trackCustom', 'VerVideo', propiedad({}));
+      interes('video');
+    }
   }, true);
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest('a[href]') : null;
