@@ -14,7 +14,8 @@
     palermo: 'quiero información sobre la casa en Palermo.',
     sanmarcel: 'quiero información sobre la casa en San Marcel.',
     inversion: 'quiero información sobre el portafolio de inversión.',
-    precio: 'quiero precios y fotos.'
+    precio: 'quiero precios y fotos.',
+    hungria: 'me interesa el apartamento en Reserva de Hungría (Expoferias), $880 millones. Vi el reel y quiero agendar una visita.'
   };
   var texto = 'Hola Ibonne, ' + (TEMAS[t] || TEMAS.contacto);
   // Mismo formato que el resto del sitio: "(Vengo de Instagram)" según utm_source.
