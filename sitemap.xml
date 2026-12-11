@@ -326,6 +326,7 @@
     <loc>https://ibonnetoroinversionesinmobiliarias.com/activos/apartamento-expoferias-hungria/</loc>
     <image:image><image:loc>https://ibonnetoroinversionesinmobiliarias.com/images/fichas/apartamento-expoferias-hungria/01.jpg</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/activos/apartamento-expoferias-hungria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-expoferias-hungria/"/>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -365,5 +366,13 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/activos/apartamento-cipres-bella-suiza/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-cipres-bella-suiza/"/>
     <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-expoferias-hungria/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ibonnetoroinversionesinmobiliarias.com/activos/apartamento-expoferias-hungria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ibonnetoroinversionesinmobiliarias.com/en/properties/apartamento-expoferias-hungria/"/>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
