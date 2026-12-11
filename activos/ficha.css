@@ -140,7 +140,7 @@ ul.iconos .ico{position:absolute;left:0;top:50%;margin-top:-12px;width:24px;heig
 .compra .ventajas li{padding:3px 0 3px 14px}
 .compra .ventajas li::before{width:6px;height:6px;top:10px;left:0}
 @media (max-width:760px){.compra{grid-template-columns:minmax(0,1fr)}.compra .btn{width:100%}}
-.dudas{margin:26px 0 8px;text-align:center}.btn.wa-dudas{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:14px 28px;min-height:44px;max-width:100%;box-shadow:0 10px 26px rgba(37,211,102,.35)}.btn.wa-dudas:hover{filter:brightness(1.05)}.btn.wa-dudas svg{width:24px;height:24px;flex:none}
+.dudas{margin:26px 0 8px;text-align:center}.btn.wa-dudas{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;text-decoration:none;border-radius:999px;padding:14px 28px;min-height:44px;max-width:100%}.btn.wa-dudas:hover{filter:brightness(1.04)}.btn.wa-dudas svg{width:24px;height:24px;flex:none}
 .destacadas{position:relative;margin:0 0 30px;border:2px solid var(--dorado);border-radius:18px;overflow:hidden;background:var(--azul);box-shadow:0 14px 40px rgba(31,44,57,.14)}
 .d-track{position:relative;aspect-ratio:16/8;min-height:360px}
 .d-slide{position:absolute;inset:0;display:block;color:#fff;text-decoration:none;opacity:0;transition:opacity 1.8s ease-in-out}
