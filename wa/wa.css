@@ -1,0 +1,8 @@
+body.wa{display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;background:#2C3E50;color:#F5F5F5;font-family:'Open Sans',Arial,sans-serif;padding:24px;margin:0}
+.wa main{max-width:420px}
+.wa img{border-radius:16px}
+.wa h1{font-family:Poppins,Arial,sans-serif;color:#D4AF37;font-size:26px;margin:16px 0 8px}
+.wa p{margin:0 0 24px;font-size:18px;line-height:1.4}
+.wa .wa-btn{display:block;background:#25D366;color:#fff;font-weight:700;font-size:20px;text-decoration:none;padding:18px 24px;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.wa .wa-btn:active{transform:scale(.98)}
+.wa small{display:block;margin-top:16px;opacity:.7;font-size:14px}

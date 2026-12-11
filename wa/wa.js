@@ -26,6 +26,20 @@
   if (window.fbq) fbq('track', 'Contact', { canal: 'whatsapp', origen: 'dm', tema: t, categoria: q.get('c') || 'general' });
   if (window.ibonneInteres) window.ibonneInteres('whatsapp');
   if (window.gtag) gtag('event', 'click_whatsapp', { origen: 'dm', tema: t });
-  // Se espera un momento para que salgan los eventos antes de cambiar de página.
-  setTimeout(function () { location.replace(url); }, 900);
+  // iPhone y el navegador interno de Instagram/Facebook NO abren WhatsApp con una redireccion
+  // automatica (se queda cargando): solo con un toque del usuario. Alli se muestra el boton y no se redirige.
+  var ua = navigator.userAgent || '';
+  var requiereToque = /Instagram|FBAN|FBAV|FB_IAB|iPhone|iPad|iPod/i.test(ua);
+  if (requiereToque) {
+    var t1 = document.getElementById('wa-t'), s1 = document.getElementById('wa-s');
+    if (t1) t1.textContent = 'Todo listo para escribirnos';
+    if (s1) s1.textContent = 'Toca el botón para abrir el chat con Ibonne Toro.';
+    if (a) a.addEventListener('click', function () {
+      if (window.fbq) fbq('trackCustom', 'ToqueBotonWhatsApp', { tema: t });
+      if (window.gtag) gtag('event', 'toque_boton_whatsapp', { origen: 'dm', tema: t });
+    });
+  } else {
+    // Se espera un momento para que salgan los eventos antes de cambiar de página.
+    setTimeout(function () { location.replace(url); }, 900);
+  }
 })();
