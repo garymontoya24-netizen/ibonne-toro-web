@@ -16,6 +16,7 @@
     sanmarcel: 'quiero información sobre la casa en San Marcel.',
     inversion: 'quiero información sobre el portafolio de inversión.',
     precio: 'quiero precios y fotos.',
+    saludo: 'quiero hablar contigo sobre un inmueble.',
     hungria: 'me interesa el apartamento en Reserva de Hungría (Expoferias), $880 millones. Vi el reel y quiero agendar una visita.'
   };
   var texto = 'Hola Ibonne, ' + (TEMAS[t] || TEMAS.contacto);
