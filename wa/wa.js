@@ -12,6 +12,7 @@
     florida: 'quiero información sobre las casas de La Florida.',
     campestres: 'quiero información sobre las casas campestres.',
     trebol: 'quiero información sobre la casa en El Trébol.',
+    vender: 'quiero vender mi inmueble y me gustaría una asesoría.',
     palermo: 'quiero información sobre la casa en Palermo.',
     sanmarcel: 'quiero información sobre la casa en San Marcel.',
     inversion: 'quiero información sobre el portafolio de inversión.',
